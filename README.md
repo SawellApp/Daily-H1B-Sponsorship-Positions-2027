@@ -2,11 +2,11 @@
 
 The first section lists postings that mention H-1B sponsorship. The second lists jobs at employers matched by name to [USCIS FY2026 approvals](https://www.uscis.gov/tools/reports-and-studies/h-1b-employer-data-hub) for new, concurrent or changed employment. **Employer history does not confirm sponsorship for a specific job.** Check the location and eligibility requirements with the employer.
 
-**398 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
+**391 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
 
-[All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions)
+[Search postings that mention sponsorship](https://sawell.app/h1b-jobs?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions)
 
-[Sponsorship mentioned in the posting (113)](#sponsorship-mentioned-in-the-posting) · [Employer history only (285)](#employer-history-only)
+[Sponsorship mentioned in the posting (108)](#sponsorship-mentioned-in-the-posting) · [Employer history only (283)](#employer-history-only)
 
 ## Sponsorship mentioned in the posting
 
@@ -120,11 +120,6 @@ The first section lists postings that mention H-1B sponsorship. The second lists
 | FOX Rehabilitation | [Physical Therapist - Dover, NH](https://sawell.app/jobs/physical-therapist-dover-nh-at-fox-rehabilitation-cj_da7facb76c9d606ee11d7ce6b9174d1c37ea15b9?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | NH | H-1B sponsorship | 2026-12-01 |
 | FOX Rehabilitation | [Physical Therapist - Greater Louisville, KY](https://sawell.app/jobs/physical-therapist-greater-louisville-ky-at-fox-rehabilitation-cj_8b885aac35af6f581a8edaee90558afbbcd674cb?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | KY | H-1B sponsorship | 2026-12-01 |
 | FOX Rehabilitation | [Physical Therapist - Mansfield, MA](https://sawell.app/jobs/physical-therapist-mansfield-ma-at-fox-rehabilitation-cj_203bf6592acea02a99c3f0094054d2592b849987?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | MA | H-1B sponsorship | 2026-12-01 |
-| Mercy | [Neurohospitalist Opportunity - Unique mix of hospital-based and virtual Neurology](https://sawell.app/jobs/neurohospitalist-opportunity-unique-mix-of-hospital-based-and-virtual-neurology-at-mercy-cj_b08f8cc7bc746b3880400c4806aede5e3a4ab1c2?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | St. Louis, MO | H-1B sponsorship | 2026-11-30 |
-| FOX Rehabilitation | [Physical Therapist - Canton, OH](https://sawell.app/jobs/physical-therapist-canton-oh-at-fox-rehabilitation-cj_66b9afbdfe8eb99294e15251ad2823d30c580ff8?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | OH | H-1B sponsorship | 2026-11-30 |
-| FOX Rehabilitation | [Physical Therapist - Kennebunk, ME](https://sawell.app/jobs/physical-therapist-kennebunk-me-at-fox-rehabilitation-cj_827de3942cf5469d3552c321c4805378a1409048?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | ME | H-1B sponsorship | 2026-11-30 |
-| FOX Rehabilitation | [Physical Therapist - Oconomowoc, WI](https://sawell.app/jobs/physical-therapist-oconomowoc-wi-at-fox-rehabilitation-cj_9f98221dc6ae18bd1370185ab68cb9485e4fee5c?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | WI | H-1B sponsorship | 2026-11-30 |
-| FOX Rehabilitation | [Physical Therapist - Somerset, NJ](https://sawell.app/jobs/physical-therapist-somerset-nj-at-fox-rehabilitation-cj_e52ada9771bf5648caa903ff1b9208abd9325709?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | NJ | H-1B sponsorship | 2026-11-30 |
 
 ## Employer history only
 
@@ -413,5 +408,3 @@ The first section lists postings that mention H-1B sponsorship. The second lists
 | Labelbox | [Cyber Security Intern (contract)](https://sawell.app/jobs/cyber-security-intern-contract-at-labelbox-cj_ab83e7b607a7c4cdda7adccf106a627dcdbd9ba4?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | San Francisco Bay Area | Employer history only | 2026-12-01 |
 | McKesson | [Operations Intern - Summer 2027 - Santa Fe Springs, CA](https://sawell.app/jobs/operations-intern-summer-2027-santa-fe-springs-ca-at-mckesson-cj_35f6678e99dc4a620f1136a8f1de379ebf073819?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | Santa Fe Springs, CA, USA - 9501 S Norwalk (8147), United States | Employer history only | 2026-12-01 |
 | Skild AI | [Software Engineer, AI Training and Infrastructure](https://sawell.app/jobs/software-engineer-ai-training-and-infrastructure-at-skild-ai-cj_48ab5a957ef2986d2aa6e18ceaffd7a60515cd13?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | San Mateo, CA | Employer history only | 2026-11-30 |
-| Plaud | [Senior Mobile Engineer](https://sawell.app/jobs/senior-mobile-engineer-at-plaud-cj_de69441711ba79bd52c956a3ad5e208df3613d67?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | San Francisco | Employer history only | 2026-11-30 |
-| Columbia University | [Pre-College Instructor, Real Estate Finance &amp; Development (On-Campus), Summer 2027](https://sawell.app/jobs/pre-college-instructor-real-estate-finance-development-on-campus-summer-2027-at-columbia-university-cj_48e89b74a9d15add2a2572356be3b658898ab5d1?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions) | New York, NY, United States | Employer history only | 2026-11-28 |
