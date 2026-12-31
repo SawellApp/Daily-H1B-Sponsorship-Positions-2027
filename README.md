@@ -6,6 +6,8 @@ The first section lists postings that mention H-1B sponsorship. The second lists
 
 [Search postings that mention sponsorship](https://sawell.app/h1b-jobs?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-h1b-sponsorship-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 [Sponsorship mentioned in the posting (108)](#sponsorship-mentioned-in-the-posting) · [Employer history only (283)](#employer-history-only)
 
 ## Sponsorship mentioned in the posting
